@@ -1,0 +1,17 @@
+# Binary files
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.mp3
+
+# Obsidian metadata
+.obsidian/
+workspace.json
+
+# Temporary files
+*.tmp
+*.swp
+*~
